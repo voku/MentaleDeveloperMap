@@ -1,7 +1,8 @@
 import React from 'react';
 import { MapLocation } from '../types';
 import { getIconComponent } from '../constants';
-import { ChevronLeft, ChevronRight, Map as MapIcon, Github, Languages } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Map as MapIcon, Languages } from 'lucide-react';
+import { Github } from './BrandIcons';
 import { APP_CONFIG } from '../config';
 import { Language, translations } from '../translations';
 
